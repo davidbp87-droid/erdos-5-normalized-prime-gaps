@@ -20,7 +20,7 @@ analytic December 2026 work (limit set still open) and distribution studies
 with normalization g/log p_n, but no decade histogram / closest-approach
 table for (p_{n+1}-p_n)/log n to 10^10. Dated search result, not priority.
 
-Repository: REPO_URL (commit COMMIT)
+Repository: https://github.com/davidbp87-droid/erdos-5-normalized-prime-gaps (commit 5ba1bd5)
 Verification: independent Python sieve reproduces pi, max and all histogram
 bins at 10^7; negative control (wrong normalization); clean-copy rerun.
 
